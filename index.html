@@ -1,23 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - RollSnap</title>
-  <style>
-    body { font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
-    h1 { color: #111; }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Presenty / RollSnap</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9fafb;
+        }
+        .container {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        h1 { color: #1e293b; border-bottom: 2px solid #e2e8f0; padding-bottom: 10px; }
+        h2 { color: #0f172a; margin-top: 24px; }
+        p, li { color: #475569; }
+        .footer { margin-top: 30px; font-size: 0.9em; color: #64748b; }
+        code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-family: monospace; }
+    </style>
 </head>
 <body>
-  <h1>Privacy Policy for RollSnap</h1>
-  <p><strong>Last updated:</strong> December 17, 2026</p>
-  <p><strong>JerryTheRacer</strong> built the <strong>RollSnap</strong> app (<code>com.presenty.app</code>) as a free app. This page informs users regarding policies with the collection, use, and disclosure of Personal Information.</p>
-  <h2>Information Collection and Use</h2>
-  <p>RollSnap does not collect, store, or share any personally identifiable information on external servers. Any data created or processed by the app remains locally on your device unless explicitly exported by you.</p>
-  <h2>Third-Party Services</h2>
-  <p>The app uses standard Google Play Services required for Android distribution and stability.</p>
-  <h2>Contact Us</h2>
-  <p>If you have any questions about this Privacy Policy, contact us at: [Your Email Address]</p>
+<div class="container">
+    <h1>Privacy Policy for Presenty (RollSnap)</h1>
+    <p><strong>Last Updated:</strong> December 17, 2026</p>
+
+    <p>This Privacy Policy describes how <strong>Presenty / RollSnap</strong> (package name: <code>com.presenty.app</code>) handles data. Presenty is an offline-first teacher classroom attendance and internal marks management application built for privacy, security, and performance.</p>
+
+    <h2>1. Information Collection and Use</h2>
+    <p>Presenty is designed with a <strong>100% Offline-First Architecture</strong>:</p>
+    <ul>
+        <li><strong>No Personal Data Collection:</strong> Presenty does not collect, store, transmit, or share any personally identifiable information (PII) on external developer or third-party servers.</li>
+        <li><strong>Local Storage:</strong> All student rosters, attendance records, test marks, and PRNs created or processed within the app are stored exclusively on your device's private SQLite database (<code>rollsnap_database</code>).</li>
+        <li><strong>User-Controlled Exports & Sync:</strong> Data leaves your device <em>only when you explicitly trigger</em> an export or sync action:
+            <ul>
+                <li><strong>Excel (.xlsx) Exports:</strong> Generated locally on your device and saved directly to your device storage or shared via system intents.</li>
+                <li><strong>WhatsApp Reports:</strong> Transferred directly to the WhatsApp application installed on your device via standard Android share intents.</li>
+                <li><strong>Google Sheets Sync:</strong> Transmitted exclusively and directly to <em>your own personal Google Web App URL</em> configured by you. No intermediate servers are involved.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>2. App Permissions</h2>
+    <p>Presenty requests standard Android system permissions solely to perform user-requested features:</p>
+    <ul>
+        <li><strong>Internet Access (<code>android.permission.INTERNET</code>):</strong> Required strictly to communicate with your user-configured Google Sheets Web App URL for daily attendance/marks sync and to check for app updates on the Google Play Store.</li>
+        <li><strong>Storage Permissions:</strong> Required to save generated Excel marksheets and attendance reports to your device's Documents folder.</li>
+    </ul>
+
+    <h2>3. Third-Party Services</h2>
+    <p>The app utilizes official, standard Google Play services required for distribution and stability:</p>
+    <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li>
+        <li><a href="https://developer.android.com/guide/playcore/in-app-updates" target="_blank" rel="noopener">Google Play In-App Updates API</a></li>
+    </ul>
+
+    <h2>4. Data Security</h2>
+    <p>We value your trust in using Presenty. Since all data is stored locally in your device's protected app storage, your data benefits from Android's built-in sandbox security. We recommend securing your device with a PIN or screen lock to prevent unauthorized physical access to your device.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Presenty is a professional classroom management tool intended for use by educators, teachers, and school/college administrators. It does not address or target children under the age of 13, nor does it harvest personal information from students.</p>
+
+    <h2>6. Changes to This Privacy Policy</h2>
+    <p>We may update our Privacy Policy from time to time. You are advised to review this page periodically for any changes. Any updates will be posted on this page with a revised "Last Updated" date.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please contact us at:</p>
+    <p><strong>Email:</strong> <code>support@presenty.app</code> (Or your developer email)</p>
+
+    <div class="footer">
+        <p>&copy; 2026 Presenty / RollSnap. All rights reserved.</p>
+    </div>
+</div>
 </body>
 </html>
